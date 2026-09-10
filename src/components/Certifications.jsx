@@ -299,6 +299,18 @@ const certificates = [
     preview: "/certificates/offerletters/Magneq Software.png",
   },
   {
+    title: "Amdox Technologies",
+    type: "OfferLetters",
+    file: "/certificates/offerletters/Amdox Technologies.pdf",
+    preview: "/certificates/offerletters/Amdox Technologies.png",
+  },
+  {
+    title: "Grad Guru",
+    type: "OfferLetters",
+    file: "/certificates/offerletters/Grad Guru.pdf",
+    preview: "/certificates/offerletters/Grad Guru.png",
+  },
+  {
     title: "code samurai",
     type: "OfferLetters",
     file: "/certificates/offerletters/code samurai.pdf",

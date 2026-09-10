@@ -31,33 +31,46 @@ export default function About() {
         </div>
 
         {/* Content Below Photo */}
-        <div className="text-gray-300 leading-relaxed text-lg max-w-2xl mx-auto">
-          <p>
-  I’m <span className="text-white font-semibold">Sri Ram Teja</span>, a Computer
-  Science student who enjoys building real-world web applications from
-  idea to deployment using{" "}
-  <span className="text-purple-400">Python</span>,{" "}
-  <span className="text-purple-400">Flask</span>,{" "}
-  <span className="text-purple-400">JavaScript</span>, and{" "}
-  <span className="text-purple-400">React</span>.
-</p>
+<div className="text-gray-300 leading-relaxed text-lg max-w-2xl mx-auto text-left">
 
-<p className="mt-6">
-  I’ve worked on projects like a banking chatbot system, a flight booking
-  interface, and a movie discovery platform—focusing on clean code,
-  reliable APIs, and simple, usable interfaces.
-</p>
+  {/* Who I Am */}
+  <div className="mb-8">
+    <h3 className="text-white text-2xl font-semibold mb-3">Who I Am</h3>
+    <p>
+      I'm <span className="text-white font-semibold">Sri Ram Teja</span>, a
+      Computer Science graduate passionate about building full-stack web
+      applications and AI-powered solutions that solve real-world problems.
+    </p>
+  </div>
 
-<p className="mt-6">
-  I care about building things that actually work in the real world:
-  stable backend logic, clear data flow, and interfaces that feel smooth and
-  easy to use.
-</p>
+  {/* What I Build */}
+  <div className="mb-8">
+    <h3 className="text-white text-2xl font-semibold mb-3">What I Build</h3>
+    <p>
+      I've built projects like{" "}
+      <span className="text-purple-400 font-medium">FoodBridge AI</span>,{" "}
+      <span className="text-purple-400 font-medium">FraudShield AI</span>, and{" "}
+      <span className="text-purple-400 font-medium">BankBot</span>, where I
+      worked on everything from responsive frontends and REST APIs to backend
+      systems and AI integration.
+    </p>
+  </div>
 
-<p className="mt-8 text-sm text-gray-400">
-  Learning by building. Improving by failing. Growing with every project.
-</p>
-        </div>
+  {/* My Focus */}
+  <div>
+    <h3 className="text-white text-2xl font-semibold mb-3">My Focus</h3>
+    <p>
+      I enjoy creating software that's scalable, user-friendly, and
+      reliable—while continuously learning new technologies and improving with
+      every project.
+    </p>
+  </div>
+
+  {/* Closing Quote */}
+  <p className="mt-10 text-center text-purple-300 italic text-base">
+    “Building ideas into real-world products.”
+  </p>
+</div>
       </div>
     </section>
   );

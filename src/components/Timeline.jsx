@@ -37,6 +37,12 @@ const data = [
     text: "Built BankBot, FlightFinder, SRT Cinelite and worked as an intern, gaining real-world experience.",
     side: "right",
   },
+  {
+    year: "2026",
+    title: "B.Tech Completed",
+    text: "Graduated with a B.Tech in Computer Science with a 7.7 CGPA, ready to begin my career in Full-Stack Development and AI.",
+    side: "left",
+  },
 ];
 
 
