@@ -11,8 +11,11 @@ export default function About() {
 
       {/* Card */}
       <div className="relative z-10 max-w-4xl w-full rounded-3xl border border-white/10 bg-white/5 backdrop-blur-xl p-10 md:p-16 text-center shadow-[0_0_80px_rgba(168,85,247,0.15)]">
-        
-        <p className="text-purple-400 tracking-widest text-sm mb-4">[ ABOUT ME ]</p>
+
+        <p className="text-purple-400 tracking-widest text-sm mb-4">
+          [ ABOUT ME ]
+        </p>
+
         <h2 className="text-4xl md:text-5xl font-bold text-white mb-10">
           Who I Am
         </h2>
@@ -20,57 +23,64 @@ export default function About() {
         {/* Profile Center */}
         <div className="flex justify-center mb-10">
           <div className="relative">
-            <div className="absolute inset-0 rounded-full bg-purple-500 blur-2xl opacity-40" />
-            <img
-  src="/profile.jpg"
-  alt="Sri Ram Teja"
-  className="relative w-44 h-44 md:w-52 md:h-52 rounded-full object-cover object-top border-4 border-purple-500/40"
-/>
+            {/* Glow */}
+            <div className="absolute inset-0 rounded-full bg-purple-500 blur-2xl opacity-40 scale-110" />
 
+            {/* Fixed Circle Frame */}
+            <div className="relative w-44 h-44 md:w-52 md:h-52 rounded-full overflow-hidden border-4 border-purple-500/40 shadow-[0_0_40px_rgba(168,85,247,0.6)]">
+              <img
+                src="/profile.png"
+                alt="Sri Ram Teja"
+                className="w-full h-full object-cover transform scale-[1.42] translate-x-9 -translate-y"
+              />
+            </div>
           </div>
         </div>
 
         {/* Content Below Photo */}
-<div className="text-gray-300 leading-relaxed text-lg max-w-2xl mx-auto text-left">
+        <div className="text-gray-300 leading-relaxed text-lg max-w-2xl mx-auto text-center">
 
-  {/* Who I Am */}
-  <div className="mb-8">
-    <h3 className="text-white text-2xl font-semibold mb-3">Who I Am</h3>
-    <p>
-      I'm <span className="text-white font-semibold">Sri Ram Teja</span>, a
-      Computer Science graduate passionate about building full-stack web
-      applications and AI-powered solutions that solve real-world problems.
-    </p>
-  </div>
+          {/* Who I Am */}
+          <div className="mb-8">
+            <p>
+              I'm <span className="text-white font-semibold">Sri Ram Teja</span>, a
+              Computer Science graduate passionate about building full-stack web
+              applications and AI-powered solutions that solve real-world problems.
+            </p>
+          </div>
 
-  {/* What I Build */}
-  <div className="mb-8">
-    <h3 className="text-white text-2xl font-semibold mb-3">What I Build</h3>
-    <p>
-      I've built projects like{" "}
-      <span className="text-purple-400 font-medium">FoodBridge AI</span>,{" "}
-      <span className="text-purple-400 font-medium">FraudShield AI</span>, and{" "}
-      <span className="text-purple-400 font-medium">BankBot</span>, where I
-      worked on everything from responsive frontends and REST APIs to backend
-      systems and AI integration.
-    </p>
-  </div>
+          {/* What I Build */}
+          <div className="mb-8">
+            <h3 className="text-white text-2xl font-semibold mb-3">
+              What I Build
+            </h3>
+            <p>
+              I've built projects like{" "}
+              <span className="text-purple-400 font-medium">FoodBridge AI</span>,{" "}
+              <span className="text-purple-400 font-medium">FraudShield AI</span>, and{" "}
+              <span className="text-purple-400 font-medium">BankBot</span>, where I
+              worked on everything from responsive frontends and REST APIs to
+              backend systems and AI integration.
+            </p>
+          </div>
 
-  {/* My Focus */}
-  <div>
-    <h3 className="text-white text-2xl font-semibold mb-3">My Focus</h3>
-    <p>
-      I enjoy creating software that's scalable, user-friendly, and
-      reliable—while continuously learning new technologies and improving with
-      every project.
-    </p>
-  </div>
+          {/* My Focus */}
+          <div>
+            <h3 className="text-white text-2xl font-semibold mb-3">
+              My Focus
+            </h3>
+            <p>
+              I enjoy creating software that's scalable, user-friendly, and
+              reliable—while continuously learning new technologies and improving
+              with every project.
+            </p>
+          </div>
 
-  {/* Closing Quote */}
-  <p className="mt-10 text-center text-purple-300 italic text-base">
-    “Building ideas into real-world products.”
-  </p>
-</div>
+          {/* Closing Quote */}
+          <p className="mt-10 text-center text-purple-300 italic text-base">
+            “Building ideas into real-world products.”
+          </p>
+        </div>
       </div>
     </section>
   );
