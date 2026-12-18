@@ -8,6 +8,7 @@ import startupsuccess from "../assets/startupsuccess.png";
 import careerImg from "../assets/career.png";
 import fraud from "../assets/fraud.png";
 import foodbridge from "../assets/foodbridge.png";
+import pastebin from "../assets/pastebin.png";
 import "../styles/projects.css";
 
 
@@ -51,6 +52,14 @@ const projects = [
     desc: "AI-powered banking chatbot that handles FAQs, balance check, and transactions using NLP and Flask.",
     tech: ["Python", "Flask", "NLP", "SQLite"],
     link: "https://srt-bankbot.onrender.com/",
+  },
+  {
+    title: "PasteShare",
+    subtitle: "Full-Stack Text and Code Sharing Platform",
+    image: pastebin,
+    desc: "A secure Pastebin-inspired application for sharing text and code snippets through unique URLs, with time-based expiration, view limits, and persistent storage.",
+    tech: ["React", "Tailwind CSS", "Node.js", "Express.js", "PostgreSQL", "Neon", "Vercel"],
+    link: "https://pasteshare-chi.vercel.app/",
   },
   {
     title: "Startup Success Prediction",

@@ -27,10 +27,10 @@ const certificates = [
     preview: "/certificates/IBM ML0101EN Certificate _ Cognitive Class.png",
   },
   {
-    title: "Artificial Intelligence",
+    title: "MongoDBAssociateDeveloper-Global certification",
     type: "ALL",
-    file: "/certificates/Infosys Sprinboard AI/Artificial Intelligence.pdf",
-    preview: "/certificates/Infosys Sprinboard AI/Artificial Intelligence.png",
+    file: "/certificates/MongoDBAssociateDeveloper-global certification.pdf",
+    preview: "/certificates/MongoDBAssociateDeveloper-global certification.png",
   },
   {
     title: "Generative AI Unleashing",
@@ -43,6 +43,12 @@ const certificates = [
     type: "ALL",
     file: "/certificates/Infosys Sprinboard AI/Generative models for developers.pdf",
     preview: "/certificates/Infosys Sprinboard AI/Generative models for developers.png",
+  },
+  {
+    title: "Artificial Intelligence",
+    type: "ALL",
+    file: "/certificates/Infosys Sprinboard AI/Artificial Intelligence.pdf",
+    preview: "/certificates/Infosys Sprinboard AI/Artificial Intelligence.png",
   },
   {
     title: "Introduction to Artificial Intelligence",

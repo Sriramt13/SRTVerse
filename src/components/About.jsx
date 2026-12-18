@@ -23,16 +23,25 @@ export default function About() {
         {/* Profile Center */}
         <div className="flex justify-center mb-10">
           <div className="relative">
+
             {/* Glow */}
             <div className="absolute inset-0 rounded-full bg-purple-500 blur-2xl opacity-40 scale-110" />
 
             {/* Fixed Circle Frame */}
             <div className="relative w-44 h-44 md:w-52 md:h-52 rounded-full overflow-hidden border-4 border-purple-500/40 shadow-[0_0_40px_rgba(168,85,247,0.6)]">
+
+              {/* Profile Image */}
               <img
-                src="/profile.png"
+                src="/profile.jpeg"
                 alt="Sri Ram Teja"
-                className="w-full h-full object-cover transform scale-[1.42] translate-x-9 -translate-y"
+                className="absolute inset-0 w-full h-full object-cover"
+                style={{
+                  objectPosition: "center center",
+                  transform: "translate(-18px, 26px) scale(1.25)",
+                  transformOrigin: "center center",
+                }}
               />
+
             </div>
           </div>
         </div>
@@ -71,8 +80,8 @@ export default function About() {
             </h3>
             <p>
               I enjoy creating software that's scalable, user-friendly, and
-              reliable—while continuously learning new technologies and improving
-              with every project.
+              reliable—while continuously learning new technologies and
+              improving with every project.
             </p>
           </div>
 
@@ -80,6 +89,7 @@ export default function About() {
           <p className="mt-10 text-center text-purple-300 italic text-base">
             “Building ideas into real-world products.”
           </p>
+
         </div>
       </div>
     </section>
